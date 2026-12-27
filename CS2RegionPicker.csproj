@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>BlyatBlocker</AssemblyName>
+    <RootNamespace>CS2RegionPicker</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.2</Version>
+    <FileVersion>1.0.2</FileVersion>
+    <Copyright>GoldKingZ</Copyright>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <RollForward>LatestMajor</RollForward>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+    <InternalsVisibleTo Include="BlyatBlocker.Tests" />
+    <Using Include="System" />
+    <Using Include="System.Collections.Generic" />
+    <Using Include="System.Linq" />
+    <Using Include="System.Threading" />
+    <Using Include="System.Threading.Tasks" />
+    <EmbeddedResource Include="ReleaseKey.pem" LogicalName="BlyatBlocker.ReleaseKey" Condition="Exists('ReleaseKey.pem')" />
+    <Resource Include="Fonts\*.ttf" />
+    <None Update="Fonts\OFL.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <Compile Remove="WorldPaths.cs" />
+    <Resource Include="Countries.gz" />
+    <Resource Include="LICENSE" />
+    <Resource Include="Fonts\OFL.txt" />
+    <Resource Include="app.ico" />
+    <Resource Include="app.png" />
+    <Resource Include="flags\*.png" />
+  </ItemGroup>
+
+</Project>

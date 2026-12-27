@@ -1,0 +1,11 @@
+bin/
+obj/
+release/
+Pruefbericht/
+.vs/
+*.user
+*.pfx
+*.key
+*.pem
+*.zip
+*.bundle
